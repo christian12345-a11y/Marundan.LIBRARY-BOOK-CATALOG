@@ -1,0 +1,111 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+.page {
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Header */
+.hero {
+  background-color: #9da8d3;
+  padding: 40px 20px;
+  height: 160px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+}
+
+.hero p {
+  margin: 0;
+}
+
+/* Content */
+.content {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.section-heading {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Books */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.book-card {
+  background: white;
+  padding: 25px;
+  border: 2px solid olive;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Book Details */
+.book-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.book-title {
+  margin: 0;
+  font-size: 20px;
+}
+
+.book-info p {
+  margin: 10px 0;
+}
+
+
+.detail-label {
+  font-weight: bold;
+}
+
+/* Availability */
+.book-availability {
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.available {
+  background-color: green;
+  background: #dcfce7;
+}
+
+.unavailable {
+  background-color: red;
+  background: #f3d0d0;
+}
+
+/* Messages */
+.message-panel {
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .book-grid {
+    grid-template-columns: 1fr;
+  }
+}
