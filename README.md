@@ -81,5 +81,17 @@ http://localhost:5000
 - Check book availability
 - Fetch book data through an API
 
+## API Testing (Postman or cURL)
+
+| Request | Expected Result |
+
+Method |	Endpoint                            | Expected Status  |	Expected Result
+	GET	 |  http://localhost:5000/api/books     |     200 OK	     |  Display all books
+	GET	 |  http://localhost:5000/api/books/1   |     200 OK	     |  Display book with ID 1
+	GET	 |  http://localhost:5000/api/books/2   |     200 OK	     |  Display book with ID 2
+	GET	 |  http://localhost:5000/api/books/99	|  404 Not Found   | 	Book does not exist
+	GET	 |  http://localhost:5000/api/books/abc | 400 Bad Request  |  Invalid book ID
+	GET	 |  http://localhost:5000/api/books/0	  | 400 Bad Request  |	Invalid book ID
+
 
 # Marundan.LIBRARY-BOOK-CATALOG
