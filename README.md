@@ -32,7 +32,7 @@ LIBRARY-BOOK-CATALOG/
 
 ### 1. Clone the Repository
 
-git clone https://github.com/YOUR-USERNAME/LIBRARY-BOOK-CATALOG.git
+git clone [https://github.com/YOUR-USERNAME/LIBRARY-BOOK-CATALOG.git](https://github.com/christian12345-a11y/Marundan.LIBRARY-BOOK-CATALOG.git)
 
 ### 2. Open the Project Folder
 
